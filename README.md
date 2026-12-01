@@ -8,7 +8,7 @@ I care about the parts that make an app hold up for real users: auth and access 
 
 ## Projects
 
-### [Bookwell](https://github.com/alexanderjonasson/booking-app) · [live demo](https://bookwell-zeta.vercel.app)
+### [Bookwell](https://github.com/alexanderjonasson/Bookwell) · [live demo](https://bookwell-zeta.vercel.app)
 
 A booking app for small businesses. Customers book times for services, admins manage services and opening times. Auth with roles, double bookings blocked in the database, time zones handled across daylight saving time, WCAG 2.1 AA checked with axe, unit and end-to-end tests in CI.
 
