@@ -20,11 +20,11 @@ An AI painting coach for miniature hobbyists. Upload a photo of a painted miniat
 
 `Next.js` `TypeScript` `Claude API` `PostgreSQL` `Prisma` `Vercel Blob`
 
-### [Warhammer Army Builder](https://github.com/alexanderjonasson/warhammer-army-builder) · [live demo](https://warhammer-army-builder-app.vercel.app)
+### [Crusade Ledger](https://github.com/alexanderjonasson/crusade-ledger) · [live demo](https://warhammer-army-builder-app.vercel.app) · [Android app](https://github.com/alexanderjonasson/crusade-ledger/releases/latest)
 
-A mobile app for building Warhammer 40K armies, with its own REST API.
+A Warhammer 40K army builder for web and Android, with its own REST API. Armies are checked against the game's rules as you build them, and can be saved and shared with a public link. Accounts with JWT and roles, an admin page with usage statistics, and a demo admin anyone can try, since the data resets itself every night. Tested at three levels: Jest for the app, Vitest against a real in-memory MongoDB for the API, and Playwright end-to-end tests in CI.
 
-`React Native` `Expo` `Express` `MongoDB` `TypeScript`
+`React Native` `Expo` `Express` `MongoDB` `TypeScript` `Jest` `Playwright`
 
 ### [Job Tracker](https://github.com/alexanderjonasson/job-tracker)
 
@@ -36,4 +36,4 @@ My first full-stack app, which I use in my own job search. The whole app (databa
 
 - **Frontend:** React, Next.js, React Native, TypeScript, Tailwind CSS
 - **Backend:** Node.js, Express, Server Actions, PostgreSQL, Prisma, MongoDB
-- **Testing and tools:** Vitest, Playwright, GitHub Actions, Docker, Vercel, Git
+- **Testing and tools:** Vitest, Jest, Playwright, GitHub Actions, Docker, Vercel, Git
