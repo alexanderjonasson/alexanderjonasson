@@ -20,17 +20,17 @@ An AI painting coach for miniature hobbyists. Upload a photo of a painted miniat
 
 `Next.js` `TypeScript` `Claude API` `PostgreSQL` `Prisma` `Vercel Blob`
 
-### [Crusade Ledger](https://github.com/alexanderjonasson/crusade-ledger) · [live demo](https://warhammer-army-builder-app.vercel.app) · [Android app](https://github.com/alexanderjonasson/crusade-ledger/releases/latest)
+### [Crusade Ledger](https://github.com/alexanderjonasson/crusade-ledger) · [live demo](https://crusade-ledger.vercel.app) · [Android app](https://github.com/alexanderjonasson/crusade-ledger/releases/latest)
 
 A Warhammer 40K army builder for web and Android, with its own REST API. Armies are checked against the game's rules as you build them, and can be saved and shared with a public link. Accounts with JWT and roles, an admin page with usage statistics, and a demo admin anyone can try, since the data resets itself every night. Tested at three levels: Jest for the app, Vitest against a real in-memory MongoDB for the API, and Playwright end-to-end tests in CI.
 
 `React Native` `Expo` `Express` `MongoDB` `TypeScript` `Jest` `Playwright`
 
-### [Job Tracker](https://github.com/alexanderjonasson/job-tracker)
+### [Job Tracker](https://github.com/alexanderjonasson/job-tracker) · [live demo](https://job-tracker-topaz-xi.vercel.app)
 
-My first full-stack app, which I use in my own job search. The whole app (database, migrations and Next.js) starts with one Docker Compose command, and CI starts it the same way to check that it works.
+My first full-stack app, which I use in my own job search. Each application has a timeline from applied to interview to offer, and the app shows which companies have gone two weeks without an answer. Accounts where every query is scoped to the signed-in user, and a demo that gives each visitor an account of their own. The whole app (database, migrations and Next.js) starts with one Docker Compose command, and CI starts it the same way and runs Playwright tests against it.
 
-`Next.js` `PostgreSQL` `Prisma` `Docker`
+`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Better Auth` `Docker` `Playwright`
 
 ## Tech
 
