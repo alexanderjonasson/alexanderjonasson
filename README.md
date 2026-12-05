@@ -1,4 +1,4 @@
-# Hi, I'm Alexander 👋
+# Hi, I'm Alexander
 
 Junior fullstack developer in Stockholm. I recently finished the two-year Webmaster programme at Högskolan Väst, and I build full-stack apps with **Next.js, React, TypeScript and PostgreSQL**.
 
@@ -8,29 +8,41 @@ I care about the parts that make an app hold up for real users: auth and access 
 
 ## Projects
 
-### [Bookwell](https://github.com/alexanderjonasson/Bookwell) · [live demo](https://bookwell-zeta.vercel.app)
+### [Bookwell](https://github.com/alexanderjonasson/Bookwell)
+
+Try the [live demo](https://bookwell-zeta.vercel.app).
 
 A booking app for small businesses. Customers book times for services, admins manage services and opening times. Auth with roles, double bookings blocked in the database, time zones handled across daylight saving time, WCAG 2.1 AA checked with axe, unit and end-to-end tests in CI.
 
 `Next.js` `TypeScript` `PostgreSQL` `Prisma` `Better Auth` `Playwright` `Vitest`
 
-### [Brushwise](https://github.com/alexanderjonasson/Brushwise) · [live demo](https://brushwise.vercel.app)
+### [Brushwise](https://github.com/alexanderjonasson/Brushwise)
+
+Try the [live demo](https://brushwise.vercel.app).
 
 An AI painting coach for miniature hobbyists. Upload a photo of a painted miniature and get feedback, or get painting recipes built from the paints you own. Structured AI answers validated with Zod, image analysis, daily cost limits that hold up under simultaneous requests, and a human in the loop before AI suggestions are saved.
 
 `Next.js` `TypeScript` `Claude API` `PostgreSQL` `Prisma` `Vercel Blob`
 
-### [Crusade Ledger](https://github.com/alexanderjonasson/crusade-ledger) · [live demo](https://crusade-ledger.vercel.app) · [Android app](https://github.com/alexanderjonasson/crusade-ledger/releases/latest)
+### [Crusade Ledger](https://github.com/alexanderjonasson/crusade-ledger)
+
+Try the [live demo](https://crusade-ledger.vercel.app) or install the [Android app](https://github.com/alexanderjonasson/crusade-ledger/releases/latest).
 
 A Warhammer 40K army builder for web and Android, with its own REST API. Armies are checked against the game's rules as you build them, and can be saved and shared with a public link. Accounts with JWT and roles, an admin page with usage statistics, and a demo admin anyone can try, since the data resets itself every night. Tested at three levels: Jest for the app, Vitest against a real in-memory MongoDB for the API, and Playwright end-to-end tests in CI.
 
 `React Native` `Expo` `Express` `MongoDB` `TypeScript` `Jest` `Playwright`
 
-### [Job Tracker](https://github.com/alexanderjonasson/job-tracker) · [live demo](https://job-tracker-topaz-xi.vercel.app)
+### [Job Tracker](https://github.com/alexanderjonasson/job-tracker)
+
+Try the [live demo](https://job-tracker-topaz-xi.vercel.app).
 
 My first full-stack app, which I use in my own job search. Each application has a timeline from applied to interview to offer, and the app shows which companies have gone two weeks without an answer. Accounts where every query is scoped to the signed-in user, and a demo that gives each visitor an account of their own. The whole app (database, migrations and Next.js) starts with one Docker Compose command, and CI starts it the same way and runs Playwright tests against it.
 
 `Next.js` `TypeScript` `PostgreSQL` `Prisma` `Better Auth` `Docker` `Playwright`
+
+### Smaller React projects
+
+[N-Puzzle](https://github.com/alexanderjonasson/n-puzzle), a sliding puzzle with solvable shuffles and keyboard play. [Weather App](https://github.com/alexanderjonasson/weather-app), city search with autocomplete and a three-day forecast from OpenWeather. [TableTube](https://github.com/alexanderjonasson/tabletube), a Warhammer-themed YouTube client from a course project.
 
 ## Tech
 
