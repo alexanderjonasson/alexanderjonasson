@@ -16,6 +16,14 @@ Service orders for companies that service heavy machinery, built in a team of tw
 
 `React` `Vite` `TypeScript` `Express` `PostgreSQL` `Prisma` `Better Auth` `TanStack Query` `Zod` `Playwright`
 
+### [Consumer Rights RAG](https://github.com/alexanderjonasson/consumer-rights-rag)
+
+See it answer a question in the [recording in the README](https://github.com/alexanderjonasson/consumer-rights-rag#readme). There is no live demo, since every answer costs API credit.
+
+My first Python project. Ask about Swedish consumer law in your own words and get an answer that cites the exact law passages it is based on, or a plain "not found" when the laws don't cover it. The laws are split into chunks, embedded locally and searched with pgvector, and Claude answers only from the passages it is given. An evaluation suite of 31 questions measures both search and answers: the right passage is among the top five for 80 % of them, and all six questions outside the laws are declined. CI fails if search quality drops.
+
+`Python` `FastAPI` `PostgreSQL` `pgvector` `Claude API` `React` `TypeScript` `Docker` `Playwright`
+
 ### [Bookwell](https://github.com/alexanderjonasson/Bookwell)
 
 Try the [live demo](https://bookwell-zeta.vercel.app).
@@ -55,5 +63,5 @@ My first full-stack app, which I use in my own job search. Each application has 
 ## Tech
 
 - **Frontend:** React, Next.js, React Native, Vite, TypeScript, TanStack Query, Tailwind CSS
-- **Backend:** Node.js, Express, Server Actions, PostgreSQL, Prisma, MongoDB
-- **Testing and tools:** Vitest, Jest, Playwright, GitHub Actions, Docker, Vercel, Render, Neon, Git
+- **Backend:** Node.js, Express, Server Actions, Python, FastAPI, PostgreSQL, pgvector, Prisma, MongoDB
+- **Testing and tools:** Vitest, Jest, pytest, Playwright, GitHub Actions, Docker, Vercel, Render, Neon, Git
