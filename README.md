@@ -12,7 +12,7 @@ I care about the parts that make an app hold up for real users: auth and access 
 
 Try the [live demo](https://fieldops-drab-three.vercel.app) as dispatcher, technician or customer, no account needed.
 
-Service orders for companies that service heavy machinery, built in a team of two with [Niklas](https://github.com/Niklaskarlsson-1). The dispatcher creates and assigns orders, the technician works through checklists, photos and hours on the phone, and the customer follows their machines and reports faults in a portal. We worked like a real team: issues on a project board, ADRs for every decision, a shared Zod contract merged before the features that used it, and over 90 reviewed pull requests. Every query is scoped to the organization, editable rows use optimistic locking, and CI runs unit, integration and Playwright tests. v1.0.0 is released, with Lighthouse 99–100 in production.
+Service orders for companies that service heavy machinery, built in a team of two with [Niklas](https://github.com/Niklaskarlsson-1). The dispatcher creates and assigns orders, the technician works through checklists, photos and hours on the phone, and the customer follows their machines and reports faults in a portal. We worked like a real team: issues on a project board, ADRs for every decision, a shared Zod contract merged before the features that used it, and over 90 pull requests, most of them reviewed by the one who did not write the code. Every query is scoped to the organization, editable rows use optimistic locking, and CI runs unit, integration and Playwright tests. v1.0.0 is released, with Lighthouse 99–100 in production.
 
 `React` `Vite` `TypeScript` `Express` `PostgreSQL` `Prisma` `Better Auth` `TanStack Query` `Zod` `Playwright`
 
