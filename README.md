@@ -20,7 +20,7 @@ Service orders for companies that service heavy machinery, built in a team of tw
 
 See it answer a question in the [recording in the README](https://github.com/alexanderjonasson/consumer-rights-rag#readme). There is no live demo, since every answer costs API credit.
 
-My first Python project. Ask about Swedish consumer law in your own words and get an answer that cites the exact law passages it is based on, or a plain "not found" when the laws don't cover it. The laws are split into chunks, embedded locally and searched with pgvector, and Claude answers only from the passages it is given. An evaluation suite of 31 questions measures both search and answers: the right passage is among the top five for 80 % of them, and all six questions outside the laws are declined. CI fails if search quality drops.
+My first Python project. Ask about Swedish consumer law in your own words and get an answer that cites the exact law passages it is based on, or a plain "not found" when the laws don't cover it. The laws are split into chunks, embedded locally and searched with pgvector, and Claude answers only from the passages it is given. An evaluation suite of 31 questions measures both search and answers: the right passage is among the top five for 72 % of them, and all six questions outside the laws are declined. CI fails if search quality drops.
 
 `Python` `FastAPI` `PostgreSQL` `pgvector` `Claude API` `React` `TypeScript` `Docker` `Playwright`
 
