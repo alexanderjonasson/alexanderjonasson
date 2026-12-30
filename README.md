@@ -4,7 +4,7 @@ Junior fullstack developer in Stockholm. I recently finished the two-year Webmas
 
 I care about the parts that make an app hold up for real users: auth and access control, validation on the server, accessibility, tests and CI.
 
-**Open to junior frontend and fullstack roles.**
+**Open to junior frontend and fullstack roles.** Reach me at [alexander.jonasson94@gmail.com](mailto:alexander.jonasson94@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/alexander-jonasson-90a192446/).
 
 ## Projects
 
