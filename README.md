@@ -1,6 +1,6 @@
 # Hi, I'm Alexander
 
-Junior fullstack developer in Stockholm. I recently finished the two-year Webmaster programme at Högskolan Väst, and I build full-stack apps with **Next.js, React, TypeScript and PostgreSQL**.
+Junior fullstack developer in Stockholm. I recently finished the two-year Webmaster programme at Högskolan Väst, and I build full-stack apps with **React, TypeScript, Next.js and PostgreSQL**, and most recently with **C# and .NET on Azure**. Before that I worked as a service technician and with heavy machinery.
 
 I care about the parts that make an app hold up for real users: auth and access control, validation on the server, accessibility, tests and CI.
 
@@ -15,6 +15,14 @@ Try the [live demo](https://fieldops-drab-three.vercel.app) as dispatcher, techn
 Service orders for companies that service heavy machinery, built in a team of two with [Niklas](https://github.com/Niklaskarlsson-1). The dispatcher creates and assigns orders, the technician works through checklists, photos and hours on the phone, and the customer follows their machines and reports faults in a portal. We worked like a real team: issues on a project board, ADRs for every decision, a shared Zod contract merged before the features that used it, and over 90 pull requests, most of them reviewed by the one who did not write the code. Every query is scoped to the organization, editable rows use optimistic locking, and CI runs unit, integration and Playwright tests. v1.0.0 is released, with Lighthouse 99–100 in production.
 
 `React` `Vite` `TypeScript` `Express` `PostgreSQL` `Prisma` `Better Auth` `TanStack Query` `Zod` `Playwright`
+
+### [Hourmark](https://github.com/alexanderjonasson/hourmark)
+
+Try the [live app](https://hourmark.azurewebsites.net) as owner or driver, no account needed. The free server sleeps, so the first visit can take a minute.
+
+My first .NET project, about something I know from my years as a service technician: machines are serviced by running hours. Owners and drivers enter hours, and the app forecasts which day each service is due. The calculation is a plain C# class with its own tests, and the API is tested against a real SQL Server. Drivers are let in with a one-time link and can only enter hours. GitHub Actions deploys to Azure without a stored password. Built with Claude Code.
+
+`C#` `.NET 10` `ASP.NET Core` `EF Core` `SQL Server` `Azure` `React` `TypeScript` `Playwright`
 
 ### [Consumer Rights RAG](https://github.com/alexanderjonasson/consumer-rights-rag)
 
@@ -63,5 +71,5 @@ My first full-stack app, which I use in my own job search. Each application has 
 ## Tech
 
 - **Frontend:** React, Next.js, React Native, Vite, TypeScript, TanStack Query, Tailwind CSS
-- **Backend:** Node.js, Express, Server Actions, Python, FastAPI, PostgreSQL, pgvector, Prisma, MongoDB
-- **Testing and tools:** Vitest, Jest, pytest, Playwright, GitHub Actions, Docker, Vercel, Render, Neon, Git
+- **Backend:** C#, ASP.NET Core, EF Core, SQL Server, Node.js, Express, Server Actions, Python, FastAPI, PostgreSQL, pgvector, Prisma, MongoDB
+- **Testing and tools:** xUnit, Vitest, Jest, pytest, Playwright, GitHub Actions, Docker, Azure, Vercel, Render, Neon, Git
